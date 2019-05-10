@@ -1,5 +1,16 @@
 # IsolatedTraveler 个人资料归档
-
 不积跬步，无以至千里；不积小流，无以成江海。
-
-## vue相关
+## Base Language
+- css
+- Web API
+- ES6
+- sql
+## Framework
+- vue
+## Development Tools
+- vs code
+- sublime
+## Version Management Tools
+- git
+- npm
+## Individual Works
