@@ -1,6 +1,6 @@
 # <a name="Introduce">介绍</a>
 本文将介绍 wdxx-ui 的安装方式和基本的使用用法。
-## <a name="start"></a><a name="ready">前期准备</a>
+## <a name="Start"></a><a name="Ready">前期准备</a>
 该ui主要用于移动端开发，依赖vuex，vue-router实现弹出层的关闭。使用该组件前需要先安装vuex，vue-router,并将以下代码粘贴至对应文件代码中
 1. 安装vuex
 ```bat
@@ -65,12 +65,12 @@ new Vue({
   template: '<App/>'
 })
 ```
-## <a name="install">安装</a>
+## <a name="Install">安装</a>
 当前仅支持npm安装方式安装。
 ```bat
 npm install wdxx-ui --save
 ```
-## <a name='leadIn'>引入wdxx-ui</a>
+## <a name='LeadIn'>引入wdxx-ui</a>
 在项目src目录中main.js文件中添加如下代码：
 ```js
 import Vue from "vue"
@@ -81,10 +81,10 @@ Vue.use(wd)
 ```js
 import from 'wdxx-ui/libs/index.css'
 ```
-# <a name="components">组件</a>
+# <a name="Components">组件</a>
 基础组件的使用介绍，包括[Form表单](./#form)、[layOut布局](./#layOut)、[数据展示](./#dataShow)等等
-## <a name="form">Form</a>
+## <a name="Form">Form</a>
 Form表单常用组件的使用方法
-### <a name="input">Input</a>
+### <a name="Input">Input</a>
 
 
