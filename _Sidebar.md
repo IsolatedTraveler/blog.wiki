@@ -16,5 +16,5 @@
 - npm
 - svn(./svn)
   + [入门](./svn/#SvnStart)
-    * [查看项目svn地址](./svn/#SvnStartCheckAddress)
+    * [查看项目svn地址](./svn/#SvnStart/CheckAddress)
 ## Individual Works
