@@ -10,3 +10,8 @@ cd url
 npm init
 ```
 4. 配置完毕后，编写自己的代码
+5. 回到顶层目录执行发布命令
+```bat
+cd ..
+npm publish MyPackageName
+```
