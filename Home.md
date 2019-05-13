@@ -21,4 +21,4 @@
     * [查看项目svn地址](./svn/#SvnStartCheckAddress)
 ## Individual Works
 - [wdxx-ui](./wdxx-ui)
-  + [入门](./#start)
+  + [入门](./wdxx-ui/#start)
