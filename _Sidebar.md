@@ -19,7 +19,7 @@
   + [入门](./svn/#SvnStart)
     * [查看项目svn地址](./svn/#SvnStartCheckAddress)
 ## Individual Works
-- [wdxx-ui](./wdxx/ui)
+- [wdxx-ui](./wdxx-ui)
   + [介绍](./wdxx-ui/#Introduce)
   + [快速开始](./wdxx-ui/#Start)
     * [前期准备](./wdxx-ui/#Ready)
