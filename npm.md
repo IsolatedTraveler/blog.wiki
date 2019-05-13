@@ -15,3 +15,5 @@ npm init
 cd ..
 npm publish MyPackageName
 ```
+## 注意事项
+1. 包删除后24小时内不能上传同名的包
