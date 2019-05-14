@@ -13,8 +13,8 @@
 - sublime
 ## Version Management Tools
 - git
-- [npm](./npm)
-  + [包发布](./npm/#NpmPubilcPackage)
+- npm
+  + [包发布](./NpmPubilcPackage)
 - [svn](./svn)
   + [入门](./svn/#SvnStart)
     * [查看项目svn地址](./svn/#SvnStartCheckAddress)
