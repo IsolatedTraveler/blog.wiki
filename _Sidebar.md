@@ -4,6 +4,7 @@
 - ES6
 - Browser
   + [监听浏览器后退事件](./BrowserBack)
+  + [本地数据存储](./BrowserLocalStorage)
 - sql
 ## Framework
 - vue
