@@ -2,8 +2,8 @@
 - css
 - Web API
 - ES6
-- [Browser](./browser)
-  + [监听浏览器后退事件](./browser/#BrowserBack)
+- Browser
+  + [监听浏览器后退事件](./BrowserBack)
 - sql
 ## Framework
 - [vue](./vue)
