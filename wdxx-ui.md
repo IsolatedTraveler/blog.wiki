@@ -1,5 +1,5 @@
-# <a name="Introduce">快速开始</a>
-## <a name="Start"></a><a name="Ready">前期准备</a>
+# <a name="wdxxui-Start">快速开始</a>
+## <a name="Ready">前期准备</a>
 该ui主要用于移动端开发，依赖vuex，vue-router实现弹出层的关闭。使用该组件前需要先安装vuex，vue-router,并将以下代码粘贴至对应文件中
 1. 安装vuex
 ```bat
