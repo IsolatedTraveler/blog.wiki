@@ -8,7 +8,7 @@
 
 ### <meta>
 
-详情参考[<meta>标签](./../browser/meta.MarkDown)
+详情参考<meta>标签
 
 ```html
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
