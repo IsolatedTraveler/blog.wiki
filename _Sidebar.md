@@ -25,5 +25,5 @@
     * [安装](./wdxx-ui/#Install)
     * [引入](./wdxx-ui/#LeadIn)
   + [组件](./wdxx-ui/#Components)
-    * [Form](./wdxx-ui/#Form)
-      * [Input](./wdxx-ui/#Input)
+    * [Form](./wdxx-ui-Form)
+      * [Input](./wdxx-ui-Form/#Input)
