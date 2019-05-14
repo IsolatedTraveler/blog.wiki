@@ -1,4 +1,4 @@
-# <a name="NpmPublicPackage">包发布</a>
+# 包发布
 1. <https://www.npmjs.com> npm网站建立自己的账号
 2. 注册完毕，回到我们的电脑。Windows直接cmd到命令行，登陆npm网站账号
 ```bat
