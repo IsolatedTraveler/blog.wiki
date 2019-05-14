@@ -1,4 +1,4 @@
-# <a name="VueIframe">vue嵌套iframe一系列问题</a>
+# vue嵌套iframe一系列问题
 最近在项目中遇到一个需求需要在一个项目中直接引用另一个项目，尝试各种情况无果后选择了iframe。现将调用过程中遇到的问题做一个分享。
 
 ## router.go()的使用
