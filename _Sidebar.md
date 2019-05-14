@@ -6,8 +6,8 @@
   + [监听浏览器后退事件](./BrowserBack)
 - sql
 ## Framework
-- [vue](./vue)
-  + [vue嵌套iframe](./vue/#VueIframe)
+- vue
+  + [vue嵌套iframe](./VueIframe)
 ## Development Tools
 - vs code
 - sublime
