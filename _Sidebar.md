@@ -1,6 +1,7 @@
 ## Base Language
 - css
   + [Flex布局](./cssFlex)
+  + [文本设置](./cssFont)
 - Web API
 - ES6
 - Browser
