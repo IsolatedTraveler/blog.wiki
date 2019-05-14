@@ -5,6 +5,7 @@
 - Web API
 - ES6
   + [手机自适应](./jsMbileScreenAuto)
+  + [判断运行平台](./jsGetBrowserInfo)
 - Browser
   + [监听浏览器后退事件](./BrowserBack)
   + [本地数据存储](./BrowserLocalStorage)
