@@ -24,6 +24,15 @@
 - sublime
 ## Version Management Tools
 - [git](./git)
+  + [入门](./git/#start)
+    * [关于版本控制](./git/#about)
+    * [本地版本控制系统](./git/#local)
+    * [集中版本控制系统](./git/#vcs)
+    * [分布式版本控制系统](./git/#dvcs)
+  + [Git发展史](./git/#history)
+    * [什么是Git](./git/#what)
+    * [快照，不是差异化](./git/#snapshots)
+    * [几乎所有的操作都是本地的](./git/#almost)
 - npm
   + [包发布](./NpmPubilcPackage)
 - [svn](./svn)
