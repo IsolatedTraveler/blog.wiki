@@ -23,7 +23,7 @@
 - vs code
 - sublime
 ## Version Management Tools
-- git
+- [git](./git)
 - npm
   + [包发布](./NpmPubilcPackage)
 - [svn](./svn)
