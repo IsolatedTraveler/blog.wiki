@@ -10,7 +10,7 @@ cordova plugin add cordova-plugin-statusbar
 
 ## 沉浸式状态栏实现
 
-修改plugins\cordova-plugin-statusbar\src\android\StatusBar.java中50行initialize方法
+修改platforms\android\app\src\main\java\org\apache\cordova\statusbar\StatusBar.java中50行initialize方法
 
 ```java
             public void run() {
