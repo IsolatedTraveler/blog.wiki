@@ -39,7 +39,7 @@
 
 6.[align-self](#align-self)
 
-### <a name="flex-direction"></a>flex-direction
+### <a name="flex-direction">flex-direction</a>
 
 决定flex布局排版方向，默认为横向排版
 
@@ -78,7 +78,7 @@ flex-direction: [row](#row) | [row-reverse](#row-reverse) | [column](#column) | 
   border: 1px solid red;
 }
 ```
-#### row
+#### <a name='row'>row</a>
 
 (默认值)横向排版，起点为左上角
 
@@ -90,7 +90,7 @@ flex-direction: [row](#row) | [row-reverse](#row-reverse) | [column](#column) | 
 
 ![](http://www.sides.top/public/img/flex.direction.row.png)
 
-#### row-reverse
+#### <a name='row-reverse'>row-reverse</a>
 
 横向排版，起点为右上角
 
@@ -102,7 +102,7 @@ flex-direction: [row](#row) | [row-reverse](#row-reverse) | [column](#column) | 
 
 ![](http://www.sides.top/public/img/flex.direction.row.reverse.png)
 
-#### column
+#### <a name='column'>column</a>
 
 竖向排版，起点为左上角
 
@@ -114,7 +114,7 @@ flex-direction: [row](#row) | [row-reverse](#row-reverse) | [column](#column) | 
 
 ![](http://www.sides.top/public/img/flex.direction.column.png)
 
-#### column-reverse
+#### <a name='column-reverse'>column-reverse</a>
 
 竖向排版，起点为左下角
 
@@ -126,7 +126,7 @@ flex-direction: [row](#row) | [row-reverse](#row-reverse) | [column](#column) | 
 
 ![](http://www.sides.top/public/img/flex.direction.column.reverse.png)
 
-### flex-wrap
+### <a name='flex-wrap'>flex-wrap</a>
 
 决定flex超出主方向布局位置时是否换行，以及换行方式
 
@@ -166,7 +166,7 @@ flex: [nowrap](#nowrap) | [wrap](#wrap) | [wrap-reverse](#wrap-reverse)
 }
 ```
 
-#### nowrap
+#### <a name="nowrap">nowrap</a>
 
 默认值，不换行
 
@@ -178,7 +178,7 @@ flex: [nowrap](#nowrap) | [wrap](#wrap) | [wrap-reverse](#wrap-reverse)
 
 ![](http://www.sides.top/public/img/flex.wrap.nowrap.png)
 
-#### wrap
+#### <a name="wrap">wrap</a>
 
 换行，常规排版
 
@@ -191,7 +191,7 @@ flex: [nowrap](#nowrap) | [wrap](#wrap) | [wrap-reverse](#wrap-reverse)
 ![](http://www.sides.top/public/img/flex.wrap.wrap.png)
 
 
-#### wrap-reverse
+#### <a name="wrap-reverse">wrap-reverse</a>
 
 反向换行，从最下方往上方排版
 
@@ -203,7 +203,7 @@ flex: [nowrap](#nowrap) | [wrap](#wrap) | [wrap-reverse](#wrap-reverse)
 
 ![](http://www.sides.top/public/img/flex.wrap.wrap.reverse.png)
 
-### flex-flow
+### <a name="flex-flow">flex-flow</a>
 
 flex-flow属性是[flex-direction](#flex-direction)属性和[flex-wrap](#flex-wrap)属性的简写形式，默认值为row nowrap。
 
@@ -211,7 +211,7 @@ flex-flow属性是[flex-direction](#flex-direction)属性和[flex-wrap](#flex-wr
 flex-flow: <flex-direction> <flex-wrap>
 ```
 
-### justify-content
+### <a name="justify-content">justify-content</a>
 
 决定flex布局在主轴方向上的排版方法
 
@@ -251,7 +251,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
   border: 1px solid red;
 }
 ```
-#### flex-start
+#### <a name="flex-start">flex-start</a>
 
 默认值，沿主轴方向依次排列，无特殊样式(左对齐)
 
@@ -263,7 +263,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
 
 ![](http://www.sides.top/public/img/justify.content.flex.start.png)
 
-#### flex-end
+#### <a name="flex-end">flex-end</a>
 
 沿主轴方向反向依次排列，无特殊样式(右对齐)
 
@@ -275,7 +275,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
 
 ![](http://www.sides.top/public/img/justify.content.flex.end.png)
 
-#### center
+#### <a name="center">center</a>
 
 主轴方向居中排列，无特殊样式(居中)
 
@@ -287,7 +287,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
 
 ![](http://www.sides.top/public/img/justify.content.center.png)
 
-#### space-around
+#### <a name="space-around">space-around</a>
 
 主轴方向依次排列，子元素与子元素见自动生成等宽间隔，子元素与子元素的间隔子元素与父元素边框之间的间隔的两倍
 
@@ -299,7 +299,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
 
 ![](http://www.sides.top/public/img/justify.content.space.around.png)
 
-#### space-between
+#### <a name="space-between">space-between</a>
 
 主轴方向依次排列，两端无间隔，子元素与子元素见自动生成等宽间隔
 
@@ -311,7 +311,7 @@ justify-content: [flex-start](#flex-start) | [flex-end](#flex-end) | [center](#c
 
 ![](http://www.sides.top/public/img/justify.content.space.between.png)
 
-### align-items
+### <a name="align-items">align-items</a>
 
 align-items:  flex-start | flex-end | center | [baseline](#baseline) | [stretch](#stretch)
 
@@ -355,7 +355,7 @@ flex-start,flex-end,center规则和[justify-content](#justify-content)相同值�
 }
 ```
 
-#### baseline
+#### <a name="baseline">baseline</a>
 
 ```css
 .flex{
@@ -365,7 +365,7 @@ flex-start,flex-end,center规则和[justify-content](#justify-content)相同值�
 
 ![](http://www.sides.top/public/img/align.items.baseline.png)
 
-#### stretch
+#### <a name="stretch">stretch</a>
 
 ```css
 .flex{
@@ -375,15 +375,15 @@ flex-start,flex-end,center规则和[justify-content](#justify-content)相同值�
 
 ![](http://www.sides.top/public/img/align.items.stretch.png)
 
-### align-content
+### <a name="align-content">align-content</a>
 
 规则和[justify-content](#justify-content)相同值的规则一样，将主轴替换为交叉轴即可,在单一主轴（项目只有一行）上该属性无效
 
-## flex子元素属性
+## <a name="flexChild">flex子元素属性</a>
 
 作用于flex项目下的直接子元素
 
-### order
+### <a name="order">order</a>
 
 order属性定义项目的排列顺序。数值越小，排列越靠前，默认为0。
 
@@ -393,7 +393,7 @@ order属性定义项目的排列顺序。数值越小，排列越靠前，默认
 }
 ```
 
-### flex-grow
+### <a name="flex-grow">flex-grow</a>
 
 flex-grow属性定义项目的放大比例，默认为0，即如果存在剩余空间，也不放大。
 
@@ -407,7 +407,7 @@ flex-grow属性定义项目的放大比例，默认为0，即如果存在剩余�
 }
 ```
 
-### flex-shrink
+### <a name="flex-shrink">flex-shrink</a>
 
 flex-shrink属性定义了项目的缩小比例，默认为1，即如果空间不足，该项目将缩小。
 
@@ -421,7 +421,7 @@ flex-shrink属性定义了项目的缩小比例，默认为1，即如果空间�
 }
 ```
 
-### flex-basis
+### <a name="flex-basis">flex-basis</a>
 
 重定义项目大小，默认值auto，即项目本身大小
 
@@ -429,7 +429,7 @@ flex-shrink属性定义了项目的缩小比例，默认为1，即如果空间�
 
 自我感觉该属性用处不大
 
-### flex
+### <a name="flex">flex</a>
 
 flex属性是[flex-grow](#flex-grow)属性和[flex-shrink](#flex-shrink)属性和[flex-basis](#flex-basis)属性的简写方式
 
@@ -437,7 +437,7 @@ flex属性是[flex-grow](#flex-grow)属性和[flex-shrink](#flex-shrink)属性�
 flex: <flex-grow> <flex-shrink> <flex-basis>
 ```
 
-### align-self
+### <a name="align-self">align-self</a>
 
 align-self属性允许单个项目有与其他项目不一样的对齐方式，可覆盖align-items属性。默认值为auto，表示继承父元素的align-items属性，如果没有父元素，则等同于stretch。
 
