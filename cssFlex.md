@@ -39,7 +39,7 @@
 
 6.[align-self](#align-self)
 
-### flex-direction
+### <a name="flex-direction"></a>flex-direction
 
 决定flex布局排版方向，默认为横向排版
 
