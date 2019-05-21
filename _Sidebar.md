@@ -18,6 +18,7 @@
   + [快速开发](./cordova/#start)
   + [cordova-plugin-file-opener2](./cordova-plugin-file2)
   + [cordova-plugin-statusbar](./cordova-plugin-statusbar)
+  + [cordova-plugin-wechat](./cordova-plugin-wechat)
 ## Development Tools
 - vs code
 - sublime
