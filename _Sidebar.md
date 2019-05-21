@@ -17,6 +17,7 @@
 - [cordova](./cordova)
   + [快速开发](./cordova/#start)
   + [cordova-plugin-file-opener2](./cordova-plugin-file2)
+  + [cordova-plugin-statusbar](./cordova-plugin-statusbar)
 ## Development Tools
 - vs code
 - sublime
