@@ -17,10 +17,10 @@ cordova plugin add cordova-plugin-statusbar
                 // Clear flag FLAG_FORCE_NOT_FULLSCREEN which is set initially
                 // by the Cordova.
                 Window window = cordova.getActivity().getWindow();
-                window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
-                window.addFlags(WindowManager.LayoutParams.FLAG_TRANSLUCENT_STATUS);
-                window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUND);
-                window.setStatusBarColor(Color.TRANSPARENT);
+                window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN); // 解除强制全屏模式
+                window.addFlags(WindowManager.LayoutParams.FLAG_TRANSLUCENT_STATUS); // 添加半透明状态栏
+                // window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUND);
+                window.setStatusBarColor(Color.TRANSPARENT); // 设置状态栏背景为透明
                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
                     window.getDecorView().setFitsSystemWindows(true);
                 }
