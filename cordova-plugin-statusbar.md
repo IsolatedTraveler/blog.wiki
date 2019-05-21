@@ -19,10 +19,10 @@ cordova plugin add cordova-plugin-statusbar
                 Window window = cordova.getActivity().getWindow();
                 window.clearFlags(WindowManager.LayoutParams.FLAG_FORCE_NOT_FULLSCREEN);
                 window.addFlags(WindowManager.LayoutParams.FLAG_TRANSLUCENT_STATUS);
-				window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUND);
-				window.setStatusBarColor(Color.TRANSPARENT);
-				if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
-					window.getDecorView().setFitsSystemWindows(true);
-				}
+                window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUND);
+                window.setStatusBarColor(Color.TRANSPARENT);
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
+                    window.getDecorView().setFitsSystemWindows(true);
+                }
             }
 ```
