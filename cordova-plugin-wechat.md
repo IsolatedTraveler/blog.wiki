@@ -19,6 +19,8 @@ cordova plugin add cordova-plugin-wechat  --variable wechatappid=YOUR_WECHAT_APP
 npm install semver
 cordova plugin add cordova-plugin-wechat  --variable wechatappid=YOUR_WECHAT_APPID
 ```
-## 检查微信是否安装
+## 实现功能
+
+1. 检查是否安装
 
 参考：Git中cordova-plugin-wechat官方文档->[cordova-plugin-wechat](https://github.com/xu-li/cordova-plugin-wechat)
