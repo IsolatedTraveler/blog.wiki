@@ -12,20 +12,15 @@ vue init webpack ProjectName
 
 cd ProjectName
 
-npm install vue-router --save   路由管理（必需）详情参考vue router
-
-npm install vuex --save         全局状态管理（非必需）详情参考vue store
-
-npm install axios --save        基于Promise的HTTP客户端，用于浏览器和node.js（非必需）
-
-npm install qs --save          结合axios使用，序列化字符串（非必需）
-
-npm install sass-loader node-sass --save-dev    引入scss/less(非必需)
-
-npm install js-base64 --save                    文本转换成base64(非必需)
-
-npm install MD5 --save                    加密(非必需)
-
+| 代码 | 说明 |
+| :------ | :------ |
+| npm install vue-router --save | 路由管理（必需）详情参考vue router |
+| npm install vuex --save | 全局状态管理（非必需）详情参考vue store |
+| npm install axios --save | 基于Promise的HTTP客户端，用于浏览器和node.js（非必需） |
+| npm install qs --save | 结合axios使用，序列化字符串（非必需） |
+| npm install sass-loader node-sass --save-dev | 引入scss/less(非必需) |
+| npm install js-base64 --save | 文本转换成base64(非必需) |
+| npm install MD5 --save | 加密(非必需) |
 ## 3.自定义配置
 
 ### 更改端口
