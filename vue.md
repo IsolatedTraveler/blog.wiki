@@ -21,6 +21,8 @@ cd ProjectName
 | npm install sass-loader node-sass --save-dev | 引入scss/less | 否 |
 | npm install js-base64 --save | 文本转换成base64 | 否 |
 | npm install MD5 --save | 加密 | 否 |
+| npm install vue-svg-icon --dev-save | 加载svg图标 | 否 |
+| npm install wdxx-ui --save | 自定义UI | 否 |
 ## 3.自定义配置
 
 ### 更改端口
