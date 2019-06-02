@@ -10,6 +10,8 @@
   + [监听浏览器后退事件](./BrowserBack)
   + [本地数据存储](./BrowserLocalStorage)
 - sql
+  + mysql
+    * [更改表结构](./mysql-alert-table)
 ## Framework
 - [vue](./vue)
   + [vue快速开发](./vue/#start)
