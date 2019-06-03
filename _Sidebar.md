@@ -16,6 +16,7 @@
 - [vue](./vue)
   + [vue快速开发](./vue/#start)
   + [vue嵌套iframe](./VueIframe)
+  + [vue常见错误](./vueError)
 - [cordova](./cordova)
   + [快速开发](./cordova/#start)
   + [cordova-plugin-file-opener2](./cordova-plugin-file2)
