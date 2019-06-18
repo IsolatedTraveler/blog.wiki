@@ -12,6 +12,8 @@
 - sql
   + mysql
     * [更改表结构](./mysql-alert-table)
+  + oracle
+    * [表格信息查询](./oracle-select-table)
 ## Framework
 - [vue](./vue)
   + [vue快速开发](./vue/#start)
