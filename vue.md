@@ -49,7 +49,7 @@ src: ProjectName/config/index.js
 src:ProjectName/build/util.js
 
 更改内容：
-
+```javascript
    if (options.extract) {
       return ExtractTextPlugin.extract({
         use: loaders,
@@ -59,7 +59,7 @@ src:ProjectName/build/util.js
     } else {
       return ['vue-style-loader'].concat(loaders)
     }
-
+```
 ### 4.自定义eslint规则
 
 ProjectName/.eslintrc.js
