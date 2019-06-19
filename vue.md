@@ -46,6 +46,19 @@ src: ProjectName/config/index.js
     assetsRoot: path.resolve(__dirname, '../dist')       同上
 
     assetsPublicPath: '/'    ->     assetsPublicPath: './'     变绝对路径为相对路径，解决项目未放在主页时资源加载出错
+src:ProjectName/build/util.js
+
+更改内容：
+
+   if (options.extract) {
+      return ExtractTextPlugin.extract({
+        use: loaders,
+        fallback: 'vue-style-loader',
+        publicPath: '../../'
+      })
+    } else {
+      return ['vue-style-loader'].concat(loaders)
+    }
 
 ### 4.自定义eslint规则
 
