@@ -26,6 +26,7 @@
 针对多屏幕版本使用，通过js一次性定义
 
 ```js
+// 一下方法经实测在微信浏览器会抽风，原因未找到
 <script type="text/javascript">
   ((doc,win) => {
     var width1 = 320, userScalable = 'yes', maximumScale = 2 // 设置最优显示屏幕宽度、是否允许缩放操作['yes','no']、设置基础放大倍数
@@ -37,6 +38,18 @@
     recalc()
     win.addEventListener('orientationchange' in window ? 'orientationchange' : 'resize', recalc, false);
   })(document,window)
+</script>
+// 上述方法不行，修改未一下方法
+<script>
+var mobileFitter = (fitterWidth, maximumScale) => {
+  let body = document.documentElement, width = body.clientWidth, userScalable = 'no'
+  if (maximumScale > 1) {
+    userScalable = 'yes'
+  } else {
+    maximumScale = 1
+  }
+  document.getElementsByTagName('meta').viewport.content = 'width=' + fitterWidth +', initial-scale=1, maximum-scale=' + maximumScale + ', user-scalable=' + userScalable
+}
 </script>
 ```
 
