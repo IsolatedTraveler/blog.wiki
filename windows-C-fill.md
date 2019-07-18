@@ -18,6 +18,6 @@
 3. 隐藏文件夹合并冲突
 选中如下选择
 1. 显示隐藏的文件、文件夹和驱动器
-![](https://imgchr.com/i/ZOhh1H)
+![](https://img-blog.csdnimg.cn/20190718095903738.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzMyNDYyOTAz,size_16,color_FFFFFF,t_70)
 
 
