@@ -46,4 +46,4 @@
 ## Individual Works
 - [wdxx-ui](https://github.com/IsolatedTraveler/wdxx-ui/wiki)
 ## sundry
-- [windows系统](./sundry/windows)
+- [windows系统](./sundry/#windows)
