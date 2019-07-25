@@ -3,6 +3,7 @@
   + [Flex布局](./cssFlex)
   + [文本设置](./cssFont)
 - Web API
+  + [base64加解密](./webApi-base64)
 - ES6
   + [手机自适应](./jsMbileScreenAuto)
   + [判断运行平台](./jsGetBrowserInfo)
