@@ -26,7 +26,8 @@
   + [cordova-plugin-statusbar](./cordova-plugin-statusbar)
   + [cordova-plugin-wechat](./cordova-plugin-wechat)
 ## Development Tools
-- vs code
+- vsCode
+  + [用户自定义配置](./vsCode-setting)
 - sublime
 ## Version Management Tools
 - [git](./git)
