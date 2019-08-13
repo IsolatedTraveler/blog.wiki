@@ -13,6 +13,7 @@ ctrl+shift+P 打开命令窗口，通过命令修改配置，常见命令如下�
 ```json
 {
     "For Loop": {
+        "scope": "",
         "prefix": [
           "for",
           "for-const"
@@ -28,6 +29,7 @@ ctrl+shift+P 打开命令窗口，通过命令修改配置，常见命令如下�
 ```
 在上面的例子中：
 - “For Loop”是片段名称。如果没有description提供，它将通过IntelliSense显示。
+- scope 作用域，描述改代码片段在那些语言中生效，以,分割各语言，为空表示匹配所有文本
 - prefix定义一个或多个在IntelliSense中显示片段的触发词。子串匹配是在前缀上执行的，因此在这种情况下，“fc”可以匹配“for-const”。
 - body是一行或多行内容，在插入时将作为多行连接。新行和嵌入式选项卡将根据插入代码段的上下文进行格式化。
 - description 是IntelliSense显示的代码段的可选描述。
