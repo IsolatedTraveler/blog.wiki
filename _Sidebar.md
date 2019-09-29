@@ -47,6 +47,6 @@
   + [入门](./svn/#SvnStart)
     * [查看项目svn地址](./svn/#SvnStartCheckAddress)
 ## Individual Works
-- [wdxx-ui](https://github.com/IsolatedTraveler/wdxx-ui/wiki)
+- [wdxx-ui](https://github.com/IsolatedTraveler/wdxx-ui-test/wiki)
 ## sundry
 - [windows系统](./sundry/#windows)
