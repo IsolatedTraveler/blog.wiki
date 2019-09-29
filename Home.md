@@ -35,6 +35,7 @@
     * [几乎所有的操作都是本地的](./git/#almost)
 - npm
   + [包发布](./NpmPubilcPackage)
+  + [package.json解析](./npmPackage)
 - [svn](./svn)
   + [入门](./svn/#SvnStart)
     * [查看项目svn地址](./svn/#SvnStartCheckAddress)
