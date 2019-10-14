@@ -17,6 +17,7 @@
     * [表格信息查询](./oracle-select-table)
     * [包的使用（packages）](./oracle-packages)
     * [字符串转表格](./oracle-strToTable)
+    * [存储过程编写的快捷方式](./oracle-produce)
 ## Framework
 - [vue](./vue)
   + [vue快速开发](./vue/#start)
