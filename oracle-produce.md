@@ -13,7 +13,7 @@ select 'v_' || name || ' ' || table_name || '.' || name || '%type; --' ||
           from user_tab_columns b, user_col_comments a
          where a.column_name = b.column_name
            and a.table_name = b.table_name
-           and a.table_name = upper('table_name'))
+           and a.table_name = upper('table_name') order by column_id)
 ```
 ## 快速获取参数值
 pl/sql执行以下查询语句获取定义参数语句
@@ -24,5 +24,5 @@ select 'v_' || name || ' :=Json_Str(v_Json_Data,''' || name || '''); --' || comm
           from user_tab_columns b, user_col_comments a
          where a.column_name = b.column_name
            and a.table_name = b.table_name
-           and a.table_name = upper('table_name'))
+           and a.table_name = upper('table_name') order by column_id)
 ```
